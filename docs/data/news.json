@@ -1,5 +1,38 @@
 [
   {
+    "source": "youtube",
+    "source_id": "XiJIOtH0_vE",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST 'Dance on Christmas' OUT NOW 🎄 #BF_DanceonChristmas #BEFIRST",
+    "title_ja": "BE:FIRST 'Dance on Christmas' OUT NOW 🎄 #BF_DanceonChristmas #BEFIRST",
+    "summary_ja": "",
+    "image_url": "https://i1.ytimg.com/vi/XiJIOtH0_vE/hqdefault.jpg",
+    "members": [],
+    "url": "https://www.youtube.com/shorts/XiJIOtH0_vE",
+    "published_at": "2026-11-29T15:28:58"
+  },
+  {
+    "source": "youtube",
+    "source_id": "_Rz0ShPAyhE",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST / Dance on Christmas -Lyric Video-",
+    "title_ja": "BE:FIRST / Dance on Christmas -Lyric Video-",
+    "summary_ja": "",
+    "image_url": "https://i4.ytimg.com/vi/_Rz0ShPAyhE/hqdefault.jpg",
+    "members": [
+      "SOTA",
+      "MANATO",
+      "JUNON",
+      "SHUNTO",
+      "LEO",
+      "RYUHEI"
+    ],
+    "url": "https://www.youtube.com/watch?v=_Rz0ShPAyhE",
+    "published_at": "2026-11-29T15:00:11"
+  },
+  {
     "source": "official_news",
     "source_id": "7240",
     "source_category": "TV",
