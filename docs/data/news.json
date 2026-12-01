@@ -1,6 +1,52 @@
 [
   {
     "source": "youtube",
+    "source_id": "iiA8qjRihzU",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST / 5th Anniversary DOME TOUR 2027 OFFICIAL MERCHANDISE！ [You're My \"BESTY\" #76]",
+    "title_ja": "BE:FIRST / 5th Anniversary DOME TOUR 2027 OFFICIAL MERCHANDISE！ [You're My \"BESTY\" #76]",
+    "summary_ja": "",
+    "image_url": "https://i2.ytimg.com/vi/iiA8qjRihzU/hqdefault.jpg",
+    "members": [],
+    "url": "https://www.youtube.com/watch?v=iiA8qjRihzU",
+    "published_at": "2026-12-01T03:45:24"
+  },
+  {
+    "source": "youtube",
+    "source_id": "3VUEX7dyro0",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "Dance on Christmas🎄 #BF_DanceonChristmas #BEFIRST",
+    "title_ja": "Dance on Christmas🎄 #BF_DanceonChristmas #BEFIRST",
+    "summary_ja": "",
+    "image_url": "https://i4.ytimg.com/vi/3VUEX7dyro0/hqdefault.jpg",
+    "members": [],
+    "url": "https://www.youtube.com/shorts/3VUEX7dyro0",
+    "published_at": "2026-11-30T12:19:30"
+  },
+  {
+    "source": "youtube",
+    "source_id": "76DPG3fOg90",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST / Dance on Christmas -Teaser-",
+    "title_ja": "BE:FIRST / Dance on Christmas -Teaser-",
+    "summary_ja": "",
+    "image_url": "https://i4.ytimg.com/vi/76DPG3fOg90/hqdefault.jpg",
+    "members": [
+      "SOTA",
+      "MANATO",
+      "JUNON",
+      "SHUNTO",
+      "LEO",
+      "RYUHEI"
+    ],
+    "url": "https://www.youtube.com/watch?v=76DPG3fOg90",
+    "published_at": "2026-11-30T12:00:11"
+  },
+  {
+    "source": "youtube",
     "source_id": "XiJIOtH0_vE",
     "source_category": "VIDEO",
     "confidence": "OFFICIAL",
