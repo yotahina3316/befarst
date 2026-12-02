@@ -1,6 +1,19 @@
 [
   {
     "source": "youtube",
+    "source_id": "mJ6j7sxsuyE",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "Let’s dance with #ILLIT 🎄 #YUNAH #MINJU #BF_DanceonChristmas #BEFIRST",
+    "title_ja": "Let’s dance with #ILLIT 🎄 #YUNAH #MINJU #BF_DanceonChristmas #BEFIRST",
+    "summary_ja": "",
+    "image_url": "https://i2.ytimg.com/vi/mJ6j7sxsuyE/hqdefault.jpg",
+    "members": [],
+    "url": "https://www.youtube.com/shorts/mJ6j7sxsuyE",
+    "published_at": "2026-12-01T10:29:08"
+  },
+  {
+    "source": "youtube",
     "source_id": "iiA8qjRihzU",
     "source_category": "VIDEO",
     "confidence": "OFFICIAL",
