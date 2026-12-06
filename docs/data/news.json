@@ -1,6 +1,39 @@
 [
   {
     "source": "youtube",
+    "source_id": "Qkfdl-udUxA",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST / Dance on Christmas -Music Video-",
+    "title_ja": "BE:FIRST / Dance on Christmas -Music Video-",
+    "summary_ja": "",
+    "image_url": "https://i2.ytimg.com/vi/Qkfdl-udUxA/hqdefault.jpg",
+    "members": [
+      "SOTA",
+      "MANATO",
+      "JUNON",
+      "SHUNTO",
+      "LEO",
+      "RYUHEI"
+    ],
+    "url": "https://www.youtube.com/watch?v=Qkfdl-udUxA",
+    "published_at": "2026-12-06T03:00:08"
+  },
+  {
+    "source": "youtube",
+    "source_id": "h2iX3etsPMY",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST 海外ドキュメンタリー \"J-POP DREAM\"  Teaser2",
+    "title_ja": "BE:FIRST 海外ドキュメンタリー \"J-POP DREAM\"  Teaser2",
+    "summary_ja": "",
+    "image_url": "https://i1.ytimg.com/vi/h2iX3etsPMY/hqdefault.jpg",
+    "members": [],
+    "url": "https://www.youtube.com/watch?v=h2iX3etsPMY",
+    "published_at": "2026-12-05T14:30:08"
+  },
+  {
+    "source": "youtube",
     "source_id": "mJ6j7sxsuyE",
     "source_category": "VIDEO",
     "confidence": "OFFICIAL",
