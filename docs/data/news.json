@@ -1,6 +1,41 @@
 [
   {
     "source": "youtube",
+    "source_id": "BKXA1s0fmL0",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST / Dance on Christmas -from TBS系「CDTVライブ！ライブ！」-",
+    "title_ja": "BE:FIRST / Dance on Christmas -from TBS系「CDTVライブ！ライブ！」-",
+    "summary_ja": "",
+    "image_url": "https://i3.ytimg.com/vi/BKXA1s0fmL0/hqdefault.jpg",
+    "members": [
+      "SOTA",
+      "MANATO",
+      "JUNON",
+      "SHUNTO",
+      "LEO",
+      "RYUHEI"
+    ],
+    "url": "https://www.youtube.com/watch?v=BKXA1s0fmL0",
+    "published_at": "2026-12-14T13:00:24"
+  },
+  {
+    "source": "youtube",
+    "source_id": "3V4nqc8nyqo",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "POV: It's Christmas 🏀 #basketball #MANATO",
+    "title_ja": "POV: It's Christmas 🏀 #basketball #MANATO",
+    "summary_ja": "",
+    "image_url": "https://i4.ytimg.com/vi/3V4nqc8nyqo/hqdefault.jpg",
+    "members": [
+      "MANATO"
+    ],
+    "url": "https://www.youtube.com/shorts/3V4nqc8nyqo",
+    "published_at": "2026-12-14T11:10:27"
+  },
+  {
+    "source": "youtube",
     "source_id": "R4OGrIP8QdQ",
     "source_category": "VIDEO",
     "confidence": "OFFICIAL",
