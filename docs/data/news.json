@@ -1,5 +1,18 @@
 [
   {
+    "source": "official_news",
+    "source_id": "7248",
+    "source_category": "NEWS",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST 出演 UVERworld VS シリーズ「UVERworld vs BE:FIRST」公式チケットリセールのご案内",
+    "title_ja": "BE:FIRST 出演 UVERworld VS シリーズ「UVERworld vs BE:FIRST」公式チケットリセールのご案内",
+    "summary_ja": "",
+    "image_url": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/09/messageImage_1790134117300.webp",
+    "members": [],
+    "url": "https://befirst.tokyo/news/261226-uver-resale/",
+    "published_at": "2026-12-18T05:59:46"
+  },
+  {
     "source": "youtube",
     "source_id": "BKXA1s0fmL0",
     "source_category": "VIDEO",
