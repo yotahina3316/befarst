@@ -1,5 +1,18 @@
 [
   {
+    "source": "official_news",
+    "source_id": "7255",
+    "source_category": "TV",
+    "confidence": "OFFICIAL",
+    "title_original": "2026/12/31(木) TBS系「CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027」BE:FIRST 出演",
+    "title_ja": "2026/12/31(木) TBS系「CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027」BE:FIRST 出演",
+    "summary_ja": "",
+    "image_url": null,
+    "members": [],
+    "url": "https://befirst.tokyo/media/tv/261231-cdtv/",
+    "published_at": "2026-12-23T07:29:30"
+  },
+  {
     "source": "youtube",
     "source_id": "ztPGSNbVQFk",
     "source_category": "VIDEO",
