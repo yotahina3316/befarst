@@ -1,6 +1,19 @@
 [
   {
     "source": "official_news",
+    "source_id": "7266",
+    "source_category": "GOODS",
+    "confidence": "OFFICIAL",
+    "title_original": "「BE:FIRST Moment Box 2027」 予約販売について",
+    "title_ja": "「BE:FIRST Moment Box 2027」 予約販売について",
+    "summary_ja": "",
+    "image_url": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/12/BF_MomentBox_LANDSCAPE-scaled.webp",
+    "members": [],
+    "url": "https://befirst.tokyo/goods/befirst-moment-box-2027/",
+    "published_at": "2026-12-24T02:59:22"
+  },
+  {
+    "source": "official_news",
     "source_id": "7255",
     "source_category": "TV",
     "confidence": "OFFICIAL",
