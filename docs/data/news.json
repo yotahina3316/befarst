@@ -1,6 +1,32 @@
 [
   {
     "source": "official_news",
+    "source_id": "7286",
+    "source_category": "NEWS",
+    "confidence": "OFFICIAL",
+    "title_original": "『BE:FIRST × MIYASHITA PARK』開催決定！",
+    "title_ja": "『BE:FIRST × MIYASHITA PARK』開催決定！",
+    "summary_ja": "",
+    "image_url": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/12/BE-FIRST-20260616_0539_1880x1192-1.webp",
+    "members": [],
+    "url": "https://befirst.tokyo/news/befirstxmiyashitapark/",
+    "published_at": "2026-12-27T11:59:58"
+  },
+  {
+    "source": "official_news",
+    "source_id": "7304",
+    "source_category": "NEWS",
+    "confidence": "OFFICIAL",
+    "title_original": "「BE:FIRST × MIYASHITA PARK」Official Fan Club Booth のご案内",
+    "title_ja": "「BE:FIRST × MIYASHITA PARK」Official Fan Club Booth のご案内",
+    "summary_ja": "",
+    "image_url": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/12/FC-POP.webp",
+    "members": [],
+    "url": "https://befirst.tokyo/news/befirstxmiyashitapark_fcbooth/",
+    "published_at": "2026-12-27T11:59:24"
+  },
+  {
+    "source": "official_news",
     "source_id": "7266",
     "source_category": "GOODS",
     "confidence": "OFFICIAL",
