@@ -1,5 +1,76 @@
 [
   {
+    "source": "youtube",
+    "source_id": "oGfwo8vdAsY",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "w/ Choreographer: Ryusei harada #Heartbreaker #michael #今年イチバン聴いた歌 #BEFIRST",
+    "title_ja": "w/ Choreographer: Ryusei harada #Heartbreaker #michael #今年イチバン聴いた歌 #BEFIRST",
+    "summary_ja": "",
+    "image_url": "https://i4.ytimg.com/vi/oGfwo8vdAsY/hqdefault.jpg",
+    "members": [],
+    "url": "https://www.youtube.com/shorts/oGfwo8vdAsY",
+    "published_at": "2026-12-29T11:31:07"
+  },
+  {
+    "source": "youtube",
+    "source_id": "gsfI2CwS8IE",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "UVERworld '在るべき形'｜Respect Cover #UVERworld @uverworldSMEJ #BEFIRST #SHUNTO",
+    "title_ja": "UVERworld '在るべき形'｜Respect Cover #UVERworld @uverworldSMEJ #BEFIRST #SHUNTO",
+    "summary_ja": "",
+    "image_url": "https://i4.ytimg.com/vi/gsfI2CwS8IE/hqdefault.jpg",
+    "members": [
+      "SHUNTO"
+    ],
+    "url": "https://www.youtube.com/shorts/gsfI2CwS8IE",
+    "published_at": "2026-12-29T00:03:19"
+  },
+  {
+    "source": "youtube",
+    "source_id": "jCfgO2Tbe40",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "Exercise w/ #髙橋海人 #KingandPrince #BF_Exercise #BEFIRST #SOTA",
+    "title_ja": "Exercise w/ #髙橋海人 #KingandPrince #BF_Exercise #BEFIRST #SOTA",
+    "summary_ja": "",
+    "image_url": "https://i3.ytimg.com/vi/jCfgO2Tbe40/hqdefault.jpg",
+    "members": [
+      "SOTA"
+    ],
+    "url": "https://www.youtube.com/shorts/jCfgO2Tbe40",
+    "published_at": "2026-12-29T00:01:18"
+  },
+  {
+    "source": "youtube",
+    "source_id": "vnKs8nE72TI",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "音に揺られて皆Exercise 🕺#BF_Exercise #BEFIRST #SOTA",
+    "title_ja": "音に揺られて皆Exercise 🕺#BF_Exercise #BEFIRST #SOTA",
+    "summary_ja": "",
+    "image_url": "https://i3.ytimg.com/vi/vnKs8nE72TI/hqdefault.jpg",
+    "members": [
+      "SOTA"
+    ],
+    "url": "https://www.youtube.com/shorts/vnKs8nE72TI",
+    "published_at": "2026-12-29T00:00:35"
+  },
+  {
+    "source": "youtube",
+    "source_id": "b1kOgcPHsfk",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "#Heartbreaker #michael #今年イチバン聴いた歌 #BEFIRST",
+    "title_ja": "#Heartbreaker #michael #今年イチバン聴いた歌 #BEFIRST",
+    "summary_ja": "",
+    "image_url": "https://i3.ytimg.com/vi/b1kOgcPHsfk/hqdefault.jpg",
+    "members": [],
+    "url": "https://www.youtube.com/shorts/b1kOgcPHsfk",
+    "published_at": "2026-12-28T14:14:28"
+  },
+  {
     "source": "official_news",
     "source_id": "7286",
     "source_category": "NEWS",
