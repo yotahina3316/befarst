@@ -1,6 +1,26 @@
 [
   {
     "source": "youtube",
+    "source_id": "FNNTxoT_3U8",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST / Memories of 2026",
+    "title_ja": "BE:FIRST / Memories of 2026",
+    "summary_ja": "",
+    "image_url": "https://i3.ytimg.com/vi/FNNTxoT_3U8/hqdefault.jpg",
+    "members": [
+      "SOTA",
+      "MANATO",
+      "JUNON",
+      "SHUNTO",
+      "LEO",
+      "RYUHEI"
+    ],
+    "url": "https://www.youtube.com/watch?v=FNNTxoT_3U8",
+    "published_at": "2026-12-30T03:00:18"
+  },
+  {
+    "source": "youtube",
     "source_id": "oGfwo8vdAsY",
     "source_category": "VIDEO",
     "confidence": "OFFICIAL",
