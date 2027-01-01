@@ -1,6 +1,32 @@
 [
   {
     "source": "youtube",
+    "source_id": "24olXvE318k",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "Happy New Year!!! Welcome 2027 🎉#BEFIRST #NewYear2027",
+    "title_ja": "Happy New Year!!! Welcome 2027 🎉#BEFIRST #NewYear2027",
+    "summary_ja": "",
+    "image_url": "https://i3.ytimg.com/vi/24olXvE318k/hqdefault.jpg",
+    "members": [],
+    "url": "https://www.youtube.com/shorts/24olXvE318k",
+    "published_at": "2026-12-31T17:12:12"
+  },
+  {
+    "source": "youtube",
+    "source_id": "9B6T2lpHBAA",
+    "source_category": "VIDEO",
+    "confidence": "OFFICIAL",
+    "title_original": "BE:FIRST 'I Want You Back' #紅白歌合戦 Special Dance Break #BF_IWantYouBack #BEFIRST",
+    "title_ja": "BE:FIRST 'I Want You Back' #紅白歌合戦 Special Dance Break #BF_IWantYouBack #BEFIRST",
+    "summary_ja": "",
+    "image_url": "https://i2.ytimg.com/vi/9B6T2lpHBAA/hqdefault.jpg",
+    "members": [],
+    "url": "https://www.youtube.com/shorts/9B6T2lpHBAA",
+    "published_at": "2026-12-31T17:10:03"
+  },
+  {
+    "source": "youtube",
     "source_id": "FNNTxoT_3U8",
     "source_category": "VIDEO",
     "confidence": "OFFICIAL",
